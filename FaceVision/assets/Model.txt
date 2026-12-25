@@ -1,0 +1,9 @@
+Intel Open Model Zoo, age-gender-recognition-retail-0013 FP32.
+https://github.com/openvinotoolkit/open_model_zoo/tree/master/models/intel/age-gender-recognition-retail-0013
+Apache License 2.0, see Intel-LICENSE.txt. Converted to ONNX with tools/convert.py.
+Source files (save as tools/net.xml and tools/net.bin for optional conversion)
+https://storage.openvinotoolkit.org/repositories/open_model_zoo/2023.0/models_bin/1/age-gender-recognition-retail-0013/FP32/age-gender-recognition-retail-0013.xml
+https://storage.openvinotoolkit.org/repositories/open_model_zoo/2023.0/models_bin/1/age-gender-recognition-retail-0013/FP32/age-gender-recognition-retail-0013.bin
+The trained weights are unchanged. Output age equals estimated years divided by 100. Gender order is female, male.
+Haar classifier from OpenCV, haarcascade_frontalface_default.xml. See haar.xml for license.
+YuNet 2023mar https://github.com/opencv/opencv_zoo/tree/main/models/face_detection_yunet (MIT, see YuNet-LICENSE.txt)
